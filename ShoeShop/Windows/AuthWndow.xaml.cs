@@ -31,7 +31,7 @@ namespace ShoeShop
             {
                 User? user = App.Context.Users
                     .AsNoTracking()
-                    .FirstOrDefault(item => item.Login == loginUser);
+                    .FirstOrDefault(u => u.Login == loginUser);
 
                 if (user == null)
                 {
