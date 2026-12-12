@@ -26,7 +26,6 @@ namespace ShoeShop.Windows
         private const int ImageWidth = 300;
         private const int ImageHeight = 200;
         private const int SizeColumnMaxLength = 50;
-
         private readonly int? _productId;
         private readonly bool _isNew;
         private readonly Product _loadedProduct;
