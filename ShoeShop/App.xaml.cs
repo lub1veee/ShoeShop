@@ -11,9 +11,10 @@ namespace ShoeShop
     /// </summary>
     public partial class App : Application
     {
-        public App()
+        public static ShoesShopContext Context;
+        static App()
         {
-            ShoesShopContext Context = new ShoesShopContext(new DbContextOptionsBuilder<ShoesShopContext>().
+            Context = new ShoesShopContext(new DbContextOptionsBuilder<ShoesShopContext>().
                 UseSqlServer("Data Source=localhost;Initial Catalog=ShoesShop;Integrated Security=True;Trust Server Certificate=True").
                 Options);
         }

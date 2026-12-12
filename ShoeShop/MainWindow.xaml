@@ -5,8 +5,12 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ShoeShop"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Игрушки" Height="720" Width="1100" MinWidth="900" MinHeight="600"
+        WindowStartupLocation="CenterScreen"
+        FontFamily="Times New Roman" FontSize="14"
+        Background="{StaticResource MainBackgroundBrush}"
+        Icon="/Resources/icon.jpg">
     <Grid>
-
+        <Frame x:Name="MainFame" NavigationUIVisibility="Hidden"/>
     </Grid>
 </Window>

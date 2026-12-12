@@ -1,0 +1,27 @@
+﻿<Window x:Class="ShoeShop.AuthWndow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Обувь — Авторизация"
+        Height="480" Width="800"
+        WindowStartupLocation="CenterScreen"
+        FontFamily="Times New Roman" FontSize="15"
+        Background="{StaticResource MainBackgroundBrush}"
+        Icon="/Resources/Icon.png">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="320" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+            <Image Source="/Resources/Icon.png" Height="100" Margin="0,0,0,15" Stretch="Uniform" />
+            <TextBlock Text="Вход в аккаунт" FontSize="26" HorizontalAlignment="Center" Margin="0,0,0,15" />
+            <TextBlock Text="Логин" />
+            <TextBox x:Name="LoginBox" />
+            <TextBlock Text="Пароль" />
+            <PasswordBox x:Name="PasswordInput" />
+            <Button Content="Войти" Click="AuthClick" IsDefault="True" />
+            <Button Content="Войти как гость" Click="GuestClick" />
+        </StackPanel>
+    </Grid>
+</Window>
