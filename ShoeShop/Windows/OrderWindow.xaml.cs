@@ -7,9 +7,9 @@ using System.Windows.Input;
 
 namespace ShoeShop.Windows
 {
-    public partial class OrdersWindow : Window
+    public partial class OrderWindow : Window
     {
-        public OrdersWindow()
+        public OrderWindow()
         {
             InitializeComponent();
             UserNameTextBlock.Text = Session.DisplayName;
