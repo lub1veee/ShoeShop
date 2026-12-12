@@ -38,6 +38,7 @@
                 </ComboBox>
                 <ComboBox x:Name="SupplierComboBox" Width="200" SelectionChanged="Filter_Changed" />
             </StackPanel>
+            <Button x:Name="OrdersButton" Content="Заказы" Click="OrdersButton_Click" />
             <Button x:Name="AddButton" Content="Добавить товар" Click="AddButton_Click" />
             <Button x:Name="DeleteButton" Content="Удалить товар" Click="DeleteButton_Click" />
         </WrapPanel>

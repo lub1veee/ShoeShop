@@ -29,6 +29,7 @@ namespace ShoeShop.Windows
             SearchPanel.Visibility = Session.IsStaff ? Visibility.Visible : Visibility.Collapsed;
             AddButton.Visibility = Session.IsAdmin ? Visibility.Visible : Visibility.Collapsed;
             DeleteButton.Visibility = Session.IsAdmin ? Visibility.Visible : Visibility.Collapsed;
+            OrdersButton.Visibility = Session.IsStaff ? Visibility.Visible : Visibility.Collapsed;
         }
 
         private void LoadSuppliersFilter()
@@ -226,6 +227,10 @@ namespace ShoeShop.Windows
                 "Ошибка при работе с базой данных. Проверьте подключение и повторите действие.\n\n"
                 + (ex.InnerException?.Message ?? ex.Message),
                 "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+        private void OrdersButton_Click(object sender, RoutedEventArgs e)
+        {
+            new OrdersWindow { Owner = this }.ShowDialog();
         }
     }
 }

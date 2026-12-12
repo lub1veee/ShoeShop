@@ -1,10 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace ShoeShop.Models;
 
-namespace ShoeShop.Models.Extensions
+public partial class Order
 {
-    internal class OrderExtensions
-    {
-    }
+    public string ItemsDisplay =>
+        string.Join(", ", OrderProducts.Select(op => $"{op.IdProductNavigation?.Article}, {op.Quantity}"));
+
+    public string StatusName => Status?.Name?.Trim() ?? "";
+
+    public string AddressDisplay => AdressPoint?.Adress ?? "";
+
+    public string OrderDateDisplay => DateOrder.ToString("dd.MM.yyyy");
+
+    public string DeliveryDateDisplay => DateDelivery.ToString("dd.MM.yyyy");
 }
