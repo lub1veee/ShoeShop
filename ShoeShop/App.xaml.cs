@@ -1,4 +1,6 @@
-﻿using System.Configuration;
+﻿using Microsoft.EntityFrameworkCore;
+using ShoeShop.Models;
+using System.Configuration;
 using System.Data;
 using System.Windows;
 
@@ -9,6 +11,12 @@ namespace ShoeShop
     /// </summary>
     public partial class App : Application
     {
+        public App()
+        {
+            ShoesShopContext Context = new ShoesShopContext(new DbContextOptionsBuilder<ShoesShopContext>().
+                UseSqlServer("Data Source=localhost;Initial Catalog=ShoesShop;Integrated Security=True;Trust Server Certificate=True").
+                Options);
+        }
     }
 
 }
