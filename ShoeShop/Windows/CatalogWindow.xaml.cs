@@ -230,7 +230,7 @@ namespace ShoeShop.Windows
         }
         private void OrdersButton_Click(object sender, RoutedEventArgs e)
         {
-            new OrdersWindow { Owner = this }.ShowDialog();
+            new OrderWindow { Owner = this }.ShowDialog();
         }
     }
 }
