@@ -1,4 +1,10 @@
 <Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
   <Project Path="ProcurementLibrary/ProcurementLibrary.csproj" Id="4bc34afe-a5d5-44d1-bfd0-7e3430d2aa08" />
   <Project Path="ShoeShop/ShoeShop.csproj" />
+  <Project Path="ShoesShope/ShoesShope.vcxproj" Id="e7a49b49-2338-4a25-a315-875e8c7045db" />
 </Solution>
