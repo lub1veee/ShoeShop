@@ -34,4 +34,7 @@
 			<Resource Include="Resources\*.png" />
 			<Resource Include="Resources\*.jpg" />
 		</ItemGroup>
+		<ItemGroup>
+		  <ProjectReference Include="..\ProcurementLibrary\ProcurementLibrary.csproj" />
+		</ItemGroup>
 </Project>
